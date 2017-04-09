@@ -1,0 +1,2 @@
+# Welcome to the Integrity wiki!
+This wiki will not be worked on until the initial release of Integrity. Some things might change, and some things might be removed. Please wait until the initial release, and if we are there, please feel free to spam me with messages saying, "HEY! YOU NEED TO MAKE A WIKI!"
